@@ -1,0 +1,37 @@
+1. Add employee
+2. Display employees
+3. Exit
+Enter your choice: 1
+
+Enter employee ID: 101
+Enter full name: Rahul Sharma
+Enter department: IT
+Enter designation: Manager
+
+Employee record saved.
+
+1. Add employee
+2. Display employees
+3. Exit
+Enter your choice: 1
+
+Enter employee ID: 102
+Enter full name: Amit Patil
+Enter department: HR
+Enter designation: Assistant
+
+Employee record saved.
+
+1. Add employee
+2. Display employees
+3. Exit
+Enter your choice: 2
+
+ID | Name | Department | Designation
+101 | Rahul Sharma | IT | Manager
+102 | Amit Patil | HR | Assistant
+
+1. Add employee
+2. Display employees
+3. Exit
+Enter your choice: 3
